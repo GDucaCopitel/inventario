@@ -1,0 +1,9 @@
+MAGAZZINO TABACCHI - installazione su iPhone
+
+1. Carica TUTTI i file di questa cartella in un repository GitHub (es. "magazzino") e attiva GitHub Pages
+   (Settings > Pages > Branch: main / root). Come fatto per l'Agenda.
+2. Apri l'indirizzo https://TUONOME.github.io/magazzino/ con Safari sull'iPhone.
+3. Condividi > "Aggiungi alla schermata Home".
+4. Al primo "Scan" consenti l'accesso alla fotocamera.
+
+I dati restano sul telefono: usa "Altro > Salva / condividi backup" ogni tanto (puoi mandarlo su Telegram o File).
